@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+   <header> <h1>Students Grades Management Sysyem</h1></header>
+   <main><div class="cards">
+      <div class="card">Student Number <div >5</div></div>
+      <div class="card">Perfect Students <div >5</div></div>
+      <div class="card">Sucsess Students <div >5</div></div>
+      <div class="card">Failed Students <div >5</div></div>
+    </div>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>attendance</th>
+          <th>Midterm</th>
+          <th>Final</th>
+          <th>Tasks</th>
+          <th>Total</th>
+          <th>Bonus</th>
+          <th>Final grade</th>
+          <th>Status</th>
+          <th>&lnap;&lnap;</th>
+        </tr>
+      </thead>
+      <tr style="background-color: yellow;">
+        <td>Ahmed Ali</td>
+        <td>95%</td>
+        <td>30/30</td>
+        <td>45/50</td>
+        <td>18/20</td>
+        <td>92/100</td>
+        <td>0</td>
+        <td>92/100</td>
+        <td class="p">Perfect</td>
+        <td><button class="det" onclick="show(this)" >details</button><button class="add"  onclick="add(this)" >add <span>Bonus</span></button></td>
+      </tr>
+      <tr style="background-color: green;">
+        <td> Mohamed Ahmed</td>
+        <td>82%</td>
+        <td>15/30</td>
+        <td>30/50</td>
+        <td>15/20</td>
+        <td>54/100</td>
+        <td>0</td>
+        <td>60/100</td>
+        <td class="s">Sucsess</td>
+        <td><button class="det" onclick="show(this)" >details</button><button class="add"  onclick="add(this)" >add <span>Bonus</span></button></td>
+      </tr>
+      <tr style="background-color: red;">
+        <td>Wafaa Ali</td>
+        <td>80%</td>
+        <td>13/30</td>
+        <td>20/50</td>
+        <td>15/20</td>
+        <td>48/100</td>
+        <td>0</td>
+        <td>48/100</td>
+        <td class="f">Fail</td>
+        <td><button class="det" onclick="show(this)" >details</button><button class="add"  onclick="add(this)" >add <span>Bonus</span></button></td>
+      </tr>
+        <tr style="background-color: red;">
+        <td>Wafaa Ali</td>
+        <td>70%</td>
+        <td>10/30</td>
+        <td>20/50</td>
+        <td>9/20</td>
+        <td>39/100</td>
+        <td>0</td>
+        <td>39/100</td>
+        <td class="f">Fail</td>
+        <td><button class="det" onclick="show(this)" >details</button><button class="add"  onclick="add(this)" >add <span>Bonus</span></button></td>
+      </tr>
+    </table>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
